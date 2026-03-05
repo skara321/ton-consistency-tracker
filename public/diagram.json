@@ -1,11 +1,11 @@
 {
   "nodes": [
-    { "id": "a",    "name": "Admin",              "address": "UQCUDyyZcD-eu1Pm1AZgk3hWAmMB61dxXmDRxbibKUzn9S_A",  "x": 60, "y": 30,  "color": "#c00707" },
-    { "id": "tfg",  "name": "TokenFactoryGateway", "address": "kQBpk05Jj4gLpNSpG1mqGjjEBH5oDJHelIXpm2Pyra64EI2n", "x": 60,  "y": 210, "color": "#38bdf8" },
-    { "id": "tf",   "name": "TokenFactory",         "address": "EQAGiyBnL4LjK4caVitHuENUAKrLUyRc6Dn92pHXrMAP1VmQ", "x": 407, "y": 210, "color": "#a78bfa" },
-    { "id": "mf",   "name": "ModuleFactory",         "address": "EQA1hkShMB9JlJd1Mbkv7CIkuuOS_PmB7ud0lausNEvc7lPf", "x": 754, "y": 210, "color": "#f472b6" },
-    { "id": "idfg", "name": "IdFactoryGateway",      "address": "EQC0ivuQDpGKo8j5a06IWzwY5SpwN7ulwpUKvCDwjihV6Gy5", "x": 60,  "y": 420, "color": "#fbbf24" },
-    { "id": "idf",  "name": "IdFactory",             "address": "EQDnuYfZ5Ce1Wu6jZwjDoZuYbfMhSDgS40g-7WtktpKOuEep", "x": 407, "y": 420, "color": "#34d399" }
+    { "id": "a",    "name": "Admin",              "address": "",  "x": 60, "y": 30,  "color": "#c00707" },
+    { "id": "tfg",  "name": "TokenFactoryGateway", "address": "", "x": 60,  "y": 210, "color": "#38bdf8" },
+    { "id": "tf",   "name": "TokenFactory",         "address": "", "x": 407, "y": 210, "color": "#a78bfa" },
+    { "id": "mf",   "name": "ModuleFactory",         "address": "", "x": 754, "y": 210, "color": "#f472b6" },
+    { "id": "idfg", "name": "IdFactoryGateway",      "address": "", "x": 60,  "y": 420, "color": "#fbbf24" },
+    { "id": "idf",  "name": "IdFactory",             "address": "", "x": 407, "y": 420, "color": "#34d399" }
   ],
   "relationships": [
     { "id": "r1", "from": "tf",   "to": "tfg",  "type": "owned_by", "getter": "get_owner",               "args": [],                                    "notes": "", "returnType": "address" },
