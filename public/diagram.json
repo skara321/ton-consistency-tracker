@@ -1,0 +1,22 @@
+{
+  "nodes": [
+    { "id": "a",    "name": "Admin",              "address": "",  "x": 60, "y": 30,  "color": "#c00707" },
+    { "id": "tfg",  "name": "TokenFactoryGateway", "address": "", "x": 60,  "y": 210, "color": "#38bdf8" },
+    { "id": "tf",   "name": "TokenFactory",         "address": "", "x": 407, "y": 210, "color": "#a78bfa" },
+    { "id": "mf",   "name": "ModuleFactory",         "address": "", "x": 754, "y": 210, "color": "#f472b6" },
+    { "id": "idfg", "name": "IdFactoryGateway",      "address": "", "x": 60,  "y": 420, "color": "#fbbf24" },
+    { "id": "idf",  "name": "IdFactory",             "address": "", "x": 407, "y": 420, "color": "#34d399" }
+  ],
+  "relationships": [
+    { "id": "r1", "from": "tf",   "to": "tfg",  "type": "owned_by", "getter": "get_owner",               "args": [],                                    "notes": "", "returnType": "address" },
+    { "id": "r2", "from": "tfg",  "to": "tf",   "type": "stores",   "getter": "get_factory",              "args": [],                                    "notes": "", "returnType": "address" },
+    { "id": "r3", "from": "tf",   "to": "idf",  "type": "stores",   "getter": "get_id_factory",           "args": [],                                    "notes": "", "returnType": "address" },
+    { "id": "r4", "from": "tf",   "to": "mf",   "type": "stores",   "getter": "get_module_factory",       "args": [],                                    "notes": "", "returnType": "address" },
+    { "id": "r6",  "from": "idf",  "to": "idfg", "type": "owned_by", "getter": "get_owner",               "args": [],                                    "notes": "", "returnType": "address" },
+    { "id": "r7",  "from": "idfg", "to": "idf",  "type": "stores",   "getter": "get_id_factory",          "args": [],                                    "notes": "", "returnType": "address" },
+    { "id": "r8",  "from": "idf",  "to": "tf",   "type": "has",      "getter": "is_token_factory_getter", "args": [{ "type": "slice", "value": "@to" }], "notes": "", "returnType": "bool" },
+    { "id": "r9",  "from": "tfg",  "to": "a",    "type": "owned_by", "getter": "get_owner",               "args": [],                                    "notes": "", "returnType": "address" },
+    { "id": "r10", "from": "idfg", "to": "a",    "type": "owned_by", "getter": "get_owner",               "args": [],                                    "notes": "", "returnType": "address" },
+    { "id": "r11", "from": "mf",   "to": "a",    "type": "owned_by", "getter": "get_owner",               "args": [],                                    "notes": "", "returnType": "address" }
+  ]
+}
